@@ -1,0 +1,71 @@
+Q3_FPL21: Missing-Value Cleaning and Group Summary — Sample Runs
+==================================================================
+
+Sample 1: Multiple Categories with Missing Values (Primary Run -> cleaned_data.csv)
+-----------------------------------------------------------------------------------
+Input:
+8
+Electronics 120
+Books 40
+Electronics NA
+Clothing 60
+Books NA
+Electronics 180
+Clothing 80
+Clothing NA
+
+Output:
+Missing Values Filled: 3
+Category Averages:
+Books: 40.00
+Clothing: 70.00
+Electronics: 150.00
+
+Generated Q3_FPL21/cleaned_data.csv:
+category,value
+Electronics,120.0
+Books,40.0
+Electronics,150.0
+Clothing,60.0
+Books,40.0
+Electronics,180.0
+Clothing,80.0
+Clothing,70.0
+
+
+Sample 2: No Missing Values
+---------------------------
+Input:
+5
+Produce 15
+Dairy 30
+Produce 25
+Bakery 12
+Dairy 40
+
+Output:
+Missing Values Filled: 0
+Category Averages:
+Bakery: 12.00
+Dairy: 35.00
+Produce: 20.00
+
+
+Sample 3: Multiple Missing Values in Same Category & Decimal Inputs
+-------------------------------------------------------------------
+Input:
+7
+Hardware 55.5
+Software NA
+Hardware NA
+Network 80
+Software 120
+Hardware 64.5
+Software NA
+
+Output:
+Missing Values Filled: 3
+Category Averages:
+Hardware: 60.00
+Network: 80.00
+Software: 120.00

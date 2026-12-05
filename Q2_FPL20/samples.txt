@@ -1,0 +1,56 @@
+Q2_FPL20: Pandas Filtering and Sorting — Sample Runs
+====================================================
+
+Sample 1: Standard Eligible Students (Including Boundary Marks=60, Attendance=75)
+---------------------------------------------------------------------------------
+Input:
+6
+Alice 85 90
+Bob 59 95
+Charlie 72 75
+Diana 60 75
+Ethan 92 74
+Fiona 78 88
+
+Output:
+Total Eligible Students: 4
+   name  marks  attendance
+  Alice     85          90
+  Fiona     78          88
+Charlie     72          75
+  Diana     60          75
+
+
+Sample 2: No Eligible Students
+------------------------------
+Input:
+4
+Liam 55 80
+Maya 90 60
+Noah 59 74
+Olivia 40 50
+
+Output:
+No Eligible Students
+
+
+Sample 3: Tied Marks with Alphabetical Name Tie-Breaking
+--------------------------------------------------------
+Input:
+6
+Zara 85 90
+Aaron 85 80
+Liam 92 88
+Bella 85 95
+Karan 70 76
+Mia 92 82
+
+Output:
+Total Eligible Students: 6
+ name  marks  attendance
+ Liam     92          88
+  Mia     92          82
+Aaron     85          80
+Bella     85          95
+ Zara     85          90
+Karan     70          76
